@@ -10,13 +10,13 @@ cp /lib/systemd/system/getty@.service /etc/systemd/system/getty@tty1.service
 
 3. /etc/systemd/system/getty@tty1.service edit (the last line, must be ADDED):
 
-[Service]
+`[Service]`
 
-ExecStart=-/sbin/agetty --autologin root --noclear %I
+`ExecStart=-/sbin/agetty --autologin root --noclear %I`
 
-[Install]
+`[Install]`
 
-;Alias=getty@tty1.service  <<< Disregard for 8
+`;Alias=getty@tty1.service  <<< Disregard for 8`
 
 4. make a symlink in getty.target.wants
 
