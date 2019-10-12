@@ -8,4 +8,5 @@ Past the following lines
 `enable the getty@tty1.service then reboot`
 
 2 `systemctl enable getty@tty1.service`
+
 reboot
