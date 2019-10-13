@@ -2,7 +2,7 @@
 
 Past the following lines
 
-[`Service]`
+`[Service]`
 
 `ExecStart=`
 
