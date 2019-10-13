@@ -4,3 +4,5 @@
 [CentOS](https://github.com/nixoved/RadioPlayer/wiki/CentOS-8)
 
 [Flashdrive Test Speed](https://github.com/nixoved/RadioPlayer/wiki/FlashdriveTestSpeed)
+
+[AppAsService](https://github.com/nixoved/RadioPlayer/wiki/Systemd)
